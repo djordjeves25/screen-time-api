@@ -1,0 +1,22 @@
+{
+  "stats": [
+    {
+      "id": 1,
+      "category": "Globalni prosek",
+      "stat": "6h 37m",
+      "description": "Prosečno vreme korišćenja pametnih telefona dnevno u svetu."
+    },
+    {
+      "id": 2,
+      "category": "Društvene mreže",
+      "stat": "4h 24m",
+      "description": "Koliko prosečna osoba provede na društvenim mrežama."
+    },
+    {
+      "id": 3,
+      "category": "Srbija - Prosek",
+      "stat": "5h 15m",
+      "description": "Prosečno vreme po korisniku u Srbiji."
+    }
+  ]
+}
