@@ -9,14 +9,14 @@
     {
       "id": 2,
       "category": "Društvene mreže",
-      "stat": "4h 24m",
-      "description": "Koliko prosečna osoba provede na društvenim mrežama."
+      "stat": "4h 44m",
+      "description": "Prosečno vreme korišćenja društvenih mreža dnevno u svetu."
     },
     {
       "id": 3,
-      "category": "Srbija - Prosek",
+      "category": "Prosek u Srbiji",
       "stat": "5h 15m",
-      "description": "Prosečno vreme po korisniku u Srbiji."
+      "description": "Prosečno vreme koriščenja pametnih telefona dnevno u Srbiji."
     }
   ]
 }
